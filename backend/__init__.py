@@ -1,0 +1,1 @@
+# Indica que a pasta backend é um pacote Python
